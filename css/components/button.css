@@ -1,0 +1,23 @@
+/* button.css */
+
+.btn {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-decoration: none;
+}
+
+.btn-orange {
+  background-color: #E85D04;
+  color: #ffffff;
+}
+
+.btn-orange:hover {
+  background-color: #c44d02;
+}
